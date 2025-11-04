@@ -36,5 +36,5 @@ check_temperature();
 do_undervolting(video_card);
 agreement = confirm("Хотите почистим ваш компьютер?");
 if (agreement) {
-    do_cleaning()
+    do_cleaning();
 }
